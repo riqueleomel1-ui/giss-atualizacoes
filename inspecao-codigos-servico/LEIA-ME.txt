@@ -1,0 +1,21 @@
+INSPECAO DE CODIGOS DE SERVICO (NFS-e x CNAE x Fator R)
+
+Como usar
+1. Baixe o InspecaoCodigosServico.exe uma vez so e deixe na area de trabalho (ou numa pasta da rede).
+2. Clique duas vezes nele. A inspecao abre no navegador.
+3. Toda vez que abrir o programa ou apertar F5 no navegador, ele pega sozinho a versao mais nova.
+   A versao aparece no topo da pagina ("Versao ...").
+
+Na primeira vez o Windows pode avisar "O Windows protegeu o computador":
+clique em "Mais informacoes" e depois em "Executar assim mesmo".
+
+Os XMLs e planilhas das notas sao lidos so no computador de quem usa: nada das notas vai para a internet.
+A internet e usada para baixar a versao nova e para consultar os CNAEs de cada CNPJ.
+Os ajustes (Fator R, CNAEs digitados, codigos aceitos) ficam guardados no navegador de cada computador.
+Para levar para outro computador: no fim da pagina, "Levar os ajustes para outro computador".
+
+Como funciona
+O programa abre o endereco http://127.0.0.1:47323 no navegador e, a cada abertura ou F5, baixa a pagina
+index.html desta pasta do GitHub. Sem internet, usa a ultima versao baixada.
+Depois de 12 horas sem uso ele fecha sozinho.
+O codigo do programa esta em fonte-do-programa (Go).
